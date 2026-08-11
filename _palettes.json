@@ -1,0 +1,28 @@
+{
+    "nextPaletteID": 1,
+    "palettes": {
+        "custom0": {
+            "id": "custom0",
+            "name": "Knightly pallet",
+            "colors": [
+                "#000000",
+                "#FFFFFF",
+                "#000000",
+                "#2D3F9A",
+                "#366CD9",
+                "#4DB2CB",
+                "#4EB34F",
+                "#4CA94D",
+                "#E1DB3D",
+                "#E2F202",
+                "#A03D13",
+                "#B63F0C",
+                "#A8AAAD",
+                "#646262",
+                "#10910D",
+                "#E00B0B"
+            ],
+            "custom": true
+        }
+    }
+}
