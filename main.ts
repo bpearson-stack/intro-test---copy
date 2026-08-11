@@ -41,7 +41,7 @@ let T1 = sprites.create(img`
     ..........................................................................................
     `, SpriteKind.TEXT)
 T1.setPosition(40, 22)
-tiles.setCurrentTilemap(tilemap`BattleFeild`)
+tiles.setCurrentTilemap(tilemap`level2`)
 timer.after(2000, function () {
     T2 = sprites.create(img`
         ..........................................................................................
