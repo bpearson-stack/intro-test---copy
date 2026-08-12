@@ -76,6 +76,60 @@
         "tilemapTile": true,
         "displayName": "myTile10"
     },
+    "tile13": {
+        "data": "hwQQABAAAAAzMzMzMzMzCDMzMzMzMzMIMzMzMzMzMwgzMzMzMzODCDMzMzMzM4MAMzMzMzMzgwAzMzMzMzODADMzMzMzM4MAMzMzMzMzgwAzMzMziDiDADMzM4gIgAgAMzODCAAAAACDM4gAAAAAAIiICAAAAAAAAIgAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile11"
+    },
+    "tile14": {
+        "data": "hwQQABAAAAAzMzMzMzMIADMzMzMzMwgAMzMzMzODCAAzMzMzM4MAADMzMzMzgwAAMzMzMzODCAAzMzMzMzMIADMzMzMzM4gAMzODiDgzgwAzM4gAiDODCDMzCACAMzMIM4MAAIAzMwgzgwgAgDODCDMziAiIM4MAMzMzgzgzgwAzMzMzMzMIAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile12"
+    },
+    "tile15": {
+        "data": "hwQQABAAAAAzMzMzMzMIADMzMzMzM4MAMzMzMzMzgwAzMzMzMzOIADMzMzMzMwgAMzMzMzODCAAzMzMzM4gAADMzMzMziAAAMzMzMzODAAAzMzMzM4MAADMzMzMzgwAAMzMzMzODAAAzMzMzM4MAADMzMzMzgwgAMzMzMzODCAAzMzMzMzMIAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile13"
+    },
+    "tile16": {
+        "data": "hwQQABAAAAAzMzMzMzMIADMzMzMzM4MAMzMzMzMzgwAzMzMzMzODADMzMzMzM4gAMzMzMzMzgwgzMzMzMzODCDMzMzMzM4MIMzMzMzMzMwgzMzMzMzMzCDMzMzMzM4MIMzMzMzMzgwgzMzMzMzOIADMzMzMzMwgAMzMzMzMzCAAzMzMzMzMIAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile14"
+    },
+    "tile19": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAiAAIAAAAgIiDiIOIAIiIMzMzM4OIMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile17"
+    },
+    "tile20": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAgIiIiAAAgIiIiDOICAA4MzgzMzOIiDMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile18"
+    },
+    "tile21": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAIAIAAAAiAgAOIgAgIg4iAA4g4iIMzMzADgzMzMzMzMAODMzMzMzMwA4MzMzMzMzADgzMzMzMzMAiDMzMzMzMwCAMzMzMzMzAIAzMzMzMzMAiDMzMzMzMwA4MzMzMzMzgDgzMzMzMzOAMzMzMzMzMw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile19"
+    },
+    "tile18": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgIiIAACIiAiIM4MAADMziDgzCAAAMzMzMzMIAAAzMzMzM4MAADMzzMwzgwAAMzPDMzODAAAzMzM8M4MIADMzzMwzMwgAMzMzMzMziAAzM8M8MzODADMzPMMzM4gAMzM8wzMzCAAzM8M8MzMIAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile16"
+    },
+    "tile17": {
+        "data": "hwQQABAAAAAzMzMzMzMIADMzzMwzgwAAMzM8PDODAAAzM8PDM4gAADMzMzMzCAAAMzM8wzMIAAAzM8zMM4MAADMzPMMzgwAAMzMzMzODAAAzM8PMM4MIADMzPDwzMwgAMzM8PDMziAAzM8PMMzODADMzMzMzM4gAMzMzMzMzCAAzMzMzMzMIAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile15"
+    },
     "level1": {
         "id": "level1",
         "mimeType": "application/mkcd-tilemap",
@@ -97,7 +151,7 @@
     "level2": {
         "id": "level2",
         "mimeType": "application/mkcd-tilemap",
-        "data": "MTAwYTAwMDgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA3MDgwOTBhMDAwMDAwMDAwMDAwMDEwNDA2MGIwMDAwMDAwMDAwMDAwMjAzMDUwYzAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
+        "data": "MTAwYTAwMDgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxNDA3MDgwOTBhMDAwMDAwMDAwMDEzMDEwNDA2MGIwMDAwMDAwMDAwMTIwMjAzMDUwYzAwMDAwMDAwMDAxMTEwMGYwZTBkMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
         "tileset": [
             "myTiles.transparency16",
             "myTiles.tile1",
@@ -111,7 +165,15 @@
             "myTiles.tile9",
             "myTiles.tile10",
             "myTiles.tile11",
-            "myTiles.tile12"
+            "myTiles.tile12",
+            "myTiles.tile13",
+            "myTiles.tile14",
+            "myTiles.tile15",
+            "myTiles.tile17",
+            "myTiles.tile18",
+            "myTiles.tile19",
+            "myTiles.tile20",
+            "myTiles.tile21"
         ],
         "displayName": "level2"
     },
